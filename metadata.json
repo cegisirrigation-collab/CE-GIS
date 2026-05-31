@@ -1,0 +1,6 @@
+{
+  "name": "River Gauge Dashboard",
+  "description": "An interactive web mapping dashboard for real-time Sri Lanka river gauges, rainfall, and flood warning state tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
